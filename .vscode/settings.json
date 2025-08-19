@@ -1,0 +1,21 @@
+{
+    "sqltools.useNodeRuntime": true,
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "my_first_db",
+            "database": "${workspaceFolder:PYTHON}/dbs/sqlite/db.db"
+        },
+        {
+            "previewLimit": 50,
+            "server": "aws-0-eu-north-1.pooler.supabase.com",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "my_db",
+            "database": "postgres",
+            "username": "postgres.pfvrjrksvbscyxpgdyke",
+            "password": "FtH7C_Yx_hM./vL"
+        }
+    ]
+}
